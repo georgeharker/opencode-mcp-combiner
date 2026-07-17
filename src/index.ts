@@ -327,6 +327,12 @@ const McpCombinerPlugin: Plugin = async ({ client }, options) => {
         }, 1500).unref()
     }
 
+    // ⚠ DEPRECATED standalone-repo build. The maintained source now lives in the
+    // mcp-companion repo (github.com/georgeharker/mcp-companion → plugins/opencode-mcp-combiner).
+    // The npm name @geohar/opencode-mcp-combiner is unchanged — reinstall @latest to track it.
+    log("warn", "@geohar/opencode-mcp-combiner: DEPRECATED standalone-repo build — the package now ships from github.com/georgeharker/mcp-companion (plugins/opencode-mcp-combiner). Reinstall @latest to track updates.")
+    toast("warning", "opencode-mcp-combiner: deprecated build — reinstall @latest")
+
     const port = opts.port ?? DEFAULT_PORT
     const mcpName = opts.mcpName ?? DEFAULT_NAME
     const name = opts.name ?? DEFAULT_NAME
