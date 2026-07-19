@@ -4,7 +4,7 @@
 > **`@geohar/opencode-mcp-combiner`** OpenCode plugin now lives **inside the
 > mcp-companion repo**, alongside the combiner it wraps:
 >
-> **→ https://github.com/georgeharker/mcp-companion** (`plugins/opencode-mcp-combiner`).
+> **→ https://github.com/georgeharker/mcp-companion** (`plugins/opencode`).
 >
 > **The npm package name is unchanged.** `@geohar/opencode-mcp-combiner@latest`
 > keeps working and now publishes from the new home — you do **not** need to change
